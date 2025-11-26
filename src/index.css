@@ -274,3 +274,14 @@ a:hover { text-decoration: underline; }
   .nav { display: none; }
   .grid { grid-template-columns: 1fr; }
 }
+
+.avatar {
+  width: 100%;
+  max-width: 280px;
+  border-radius: 50%;
+  border: 4px solid rgba(255, 154, 194, 0.45);
+  box-shadow: 0 0 0 8px rgba(184, 137, 248, 0.25),
+              0 10px 24px rgba(255, 105, 180, 0.35);
+  margin: 0 auto;
+  display: block;
+}

@@ -64,11 +64,12 @@ function Hero() {
         </div>
       </div>
 
-      <div className="card visual" aria-hidden="true">
-        <div className="blob" />
-        <div className="frame">
-          Upload a photo or illustration here—your vibe, your story.
-        </div>
+      <div className="card visual">
+        <img
+          src="/flores.jpg"
+          alt="Jaidel Flores"
+          className="avatar"
+        />
       </div>
     </section>
   );
